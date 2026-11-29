@@ -1,10 +1,10 @@
 {
-  "latestCode": 6,
+  "latestCode": 7,
   "minCode": 0,
-  "message": "Bus Simulator 1.0.5 is here! New game modes: Bus Parking, Rush Hour, Night Route and School Run. Passengers now board, sit and rate your driving. Update now!",
+  "message": "Bus Simulator 1.0.6 is here! Police chases and challans, passengers in real clothes, a captain at the wheel and easier first routes. Update now!",
   "messages": [
-    "New game modes! Bus Parking, Rush Hour, Night Route and School Run. Update Bus Simulator now.",
-    "Bus Simulator 1.0.5: daily bonus, 3 daily missions and a reward chest. Update to claim yours!",
-    "Rain, fog, night and 7 camera views, including the door view. Update now!"
+    "Police chase! Drive carefully or get a challan. Update Bus Simulator now.",
+    "Bus Simulator 1.0.6: passengers in real clothes and your captain in his seat. Update now!",
+    "Easier first routes and wider parking bays. Update for the smoothest ride!"
   ]
 }
