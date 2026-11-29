@@ -1,10 +1,10 @@
 {
-  "latestCode": 5,
+  "latestCode": 6,
   "minCode": 0,
-  "message": "Taxi Simulator 1.0.4 is here! New modes: Rush Hour, Airport Express and Parking, passengers with personality, a daily bonus and daily missions. Update now!",
+  "message": "Taxi Simulator 1.0.5 is here! Police chases, a cab radio with 5 new city music stations, pedestrians on the streets and smoother traffic. Update now!",
   "messages": [
-    "New modes! Rush Hour, Airport Express and Parking. Update Taxi Simulator now.",
-    "Taxi Simulator 1.0.4: daily bonus, 3 daily missions and a reward chest. Update to claim yours!",
-    "Rain, fog, 6 camera views incl. cockpit, and a cleaner route line. Update now!"
+    "Police chase! Crash into cars or people and the police come after you. Update now.",
+    "New cab radio with 5 city music stations and a RADIO button. Update Taxi Simulator!",
+    "Pedestrians, smoother traffic and easier first shifts. Update for a better night on the road."
   ]
 }
