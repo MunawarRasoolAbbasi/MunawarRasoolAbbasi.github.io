@@ -1,10 +1,10 @@
 {
-  "latestCode": 8,
+  "latestCode": 9,
   "minCode": 0,
-  "message": "Bus Simulator 1.0.7 is here! Route 2 is much shorter, the first routes are smoother and the School Run is easier. Update now!",
+  "message": "Bus Simulator 1.0.8 is here! A new global leaderboard and a new shop with a No Ads option. Update now!",
   "messages": [
-    "Route 2 is now much shorter: pick up your first passengers in about a minute. Update now!",
-    "Bus Simulator 1.0.7: quicker start, green lights and fewer waits on your first routes.",
-    "School Run made easier, with more time. Update Bus Simulator now!"
+    "New global leaderboard: see how your routes rank against drivers worldwide. Update now!",
+    "Bus Simulator 1.0.8: new shop, including an option to remove ads.",
+    "Climb the leaderboard with every route. Update Bus Simulator now!"
   ]
 }

@@ -1,10 +1,10 @@
 {
-  "latestCode": 3,
+  "latestCode": 4,
   "minCode": 0,
-  "message": "A new version of Brindle Restore is here: 3 daily missions with a reward chest and gentler first restorations. Update now!",
+  "message": "Brindle Restore 1.2.0 is here, with a new No Ads option. Update now!",
   "messages": [
-    "A fresh update is ready! Update Brindle Restore for new improvements and smoother restoring.",
-    "New keepsakes are waiting! The latest version brings fixes and polish to your workshop.",
+    "A fresh update is ready! Brindle Restore 1.2.0 adds an option to remove ads.",
+    "Prefer uninterrupted restoring? The new No Ads option is here. Update now!",
     "Your workbench is ready. Update now to play the newest version of Brindle Restore!"
   ]
 }
