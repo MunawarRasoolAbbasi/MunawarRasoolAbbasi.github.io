@@ -1,10 +1,10 @@
 {
-  "latestCode": 6,
+  "latestCode": 7,
   "minCode": 0,
-  "message": "Taxi Simulator 1.0.5 is here! Police chases, a cab radio with 5 new city music stations, pedestrians on the streets and smoother traffic. Update now!",
+  "message": "Taxi Simulator 1.0.6 is here! Much shorter first shifts, easier pickups and no more long detours. Update now!",
   "messages": [
-    "Police chase! Crash into cars or people and the police come after you. Update now.",
-    "New cab radio with 5 city music stations and a RADIO button. Update Taxi Simulator!",
-    "Pedestrians, smoother traffic and easier first shifts. Update for a better night on the road."
+    "Your first fare is waiting just ahead: much shorter first shifts. Update Taxi Simulator!",
+    "Easier pickups: a rolling stop counts, and a BACK UP hint if you overshoot. Update now!",
+    "No more long detour after driving past the stop. Update for a smoother night shift."
   ]
 }

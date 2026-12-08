@@ -1,10 +1,10 @@
 {
-  "latestCode": 7,
+  "latestCode": 8,
   "minCode": 0,
-  "message": "Bus Simulator 1.0.6 is here! Police chases and challans, passengers in real clothes, a captain at the wheel and easier first routes. Update now!",
+  "message": "Bus Simulator 1.0.7 is here! Route 2 is much shorter, the first routes are smoother and the School Run is easier. Update now!",
   "messages": [
-    "Police chase! Drive carefully or get a challan. Update Bus Simulator now.",
-    "Bus Simulator 1.0.6: passengers in real clothes and your captain in his seat. Update now!",
-    "Easier first routes and wider parking bays. Update for the smoothest ride!"
+    "Route 2 is now much shorter: pick up your first passengers in about a minute. Update now!",
+    "Bus Simulator 1.0.7: quicker start, green lights and fewer waits on your first routes.",
+    "School Run made easier, with more time. Update Bus Simulator now!"
   ]
 }
