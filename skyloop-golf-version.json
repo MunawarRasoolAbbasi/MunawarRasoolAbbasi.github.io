@@ -1,10 +1,10 @@
 {
-  "latestCode": 2,
+  "latestCode": 3,
   "minCode": 0,
-  "message": "Skyloop Golf 1.0.1 is here! A new global leaderboard and a new shop with a No Ads option. Update now!",
+  "message": "Skyloop Golf 1.0.2 is here with fixes and more reliable loading. Update now!",
   "messages": [
-    "New global leaderboard: see how your scores rank worldwide. Update Skyloop Golf!",
-    "Skyloop Golf 1.0.1: new shop, including an option to remove ads.",
-    "Climb the leaderboard with every hole. Update now!"
+    "Skyloop Golf 1.0.2: a picked-up hole no longer shows NEW BEST. Update now!",
+    "More reliable loading and small fixes in Skyloop Golf 1.0.2.",
+    "Keep your scores honest on the leaderboard. Update Skyloop Golf now!"
   ]
 }
