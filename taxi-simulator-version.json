@@ -1,10 +1,10 @@
 {
-  "latestCode": 8,
+  "latestCode": 9,
   "minCode": 0,
-  "message": "Taxi Simulator 1.0.7 is here! A new global leaderboard and a new shop with a No Ads option. Update now!",
+  "message": "Taxi Simulator 1.0.8 is here! Easier first shift with driving help, shorter early rides and a new SHIFT COMPLETE banner. Update now!",
   "messages": [
-    "New global leaderboard: see how your night shifts rank worldwide. Update now!",
-    "Taxi Simulator 1.0.7: new shop, including an option to remove ads.",
-    "Climb the leaderboard with every fare. Update Taxi Simulator now!"
+    "New in 1.0.8: START SHIFT takes you straight into your first ride. Update now!",
+    "Taxi Simulator 1.0.8: shorter rides in the early shifts and smoother shift starts.",
+    "End every night in style with the new SHIFT COMPLETE banner. Update Taxi Simulator now!"
   ]
 }
