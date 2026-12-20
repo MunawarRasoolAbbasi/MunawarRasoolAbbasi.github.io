@@ -1,10 +1,10 @@
 {
-  "latestCode": 9,
+  "latestCode": 10,
   "minCode": 0,
-  "message": "Bus Simulator 1.0.8 is here! A new global leaderboard and a new shop with a No Ads option. Update now!",
+  "message": "Bus Simulator 1.0.9 is here! Easier first route, automatic doors, smoother traffic and a new ROUTE COMPLETE banner. Update now!",
   "messages": [
-    "New global leaderboard: see how your routes rank against drivers worldwide. Update now!",
-    "Bus Simulator 1.0.8: new shop, including an option to remove ads.",
-    "Climb the leaderboard with every route. Update Bus Simulator now!"
+    "New in 1.0.9: doors open and close by themselves at every stop. Update now!",
+    "Bus Simulator 1.0.9: faster loading, smoother city traffic and a fairer Route 16.",
+    "Finish every route in style with the new ROUTE COMPLETE banner. Update Bus Simulator now!"
   ]
 }
