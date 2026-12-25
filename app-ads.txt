@@ -169,3 +169,4 @@ improvedigital.com, 2464, RESELLER
 
 # Liftoff Monetize (Vungle) — mediation via AdMob
 vungle.com, 6b09edd719724f55b8bf0d43, DIRECT, c107d686becd2d77
+liftoff.ai, 6b09edd719724f55b8bf0d43, DIRECT, c107d686becd2d77
